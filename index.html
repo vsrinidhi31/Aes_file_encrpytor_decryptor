@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+   <head>
+    <meta charset="UTF-8" />
+    <title>AES Encryptor</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial;
+        background: linear-gradient(to right, #4facfe, #00f2fe);
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .box {
+        background: white;
+        padding: 30px;
+        border-radius: 12px;
+        text-align: center;
+        width: 350px;
+        box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.2);
+      }
+      h2 {
+        margin-bottom: 20px;
+      }
+      input {
+        margin: 10px 0;
+      }
+      button {
+        width: 100%;
+        padding: 10px;
+        margin-top: 10px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 16px;
+      }
+      .encrypt {
+        background: green;
+        color: white;
+      }
+
+      .decrypt {
+        background: red;
+        color: white;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="box">
+      <h2>🔐 AES Encryptor</h2>
+      <form method="post" enctype="multipart/form-data">
+        <input type="file" name="file" required /><br />
+        <button class="encrypt" formaction="/encrypt">Encrypt</button>
+        <button class="decrypt" formaction="/decrypt">Decrypt</button>
+      </form>
+    </div>
+  </body>
+</html>
